@@ -1,7 +1,7 @@
 # Palms Event Center
 
 Luxury editorial venue showcase built with React 19, TypeScript, Tailwind CSS 4, Framer Motion, and Lenis smooth scroll. Ready to deploy directly to Vercel.
-
+![alt text](image.png)
 ## Deploy to Vercel
 
 `vercel.json` is pre-configured with Vite build settings, SPA fallback rewrites, security headers, and static asset caching.
@@ -9,7 +9,7 @@ Luxury editorial venue showcase built with React 19, TypeScript, Tailwind CSS 4,
 ### Option A — GitHub + Vercel Dashboard
 1. Push this repository to GitHub.
 2. Open [vercel.com/new](https://vercel.com/new), import the repository, and click **Deploy** (zero configuration needed).
-
+![alt text](<Screenshot (161).png>)
 ### Option B — Vercel CLI
 ```bash
 npm install
